@@ -13,13 +13,18 @@ body{
     flex-direction: column;
     align-items: center;
     background-color: bisque;
+    position: relative;
 }
 
-#dishes{
+#dishes, #dishcategory{
     height: 40px;
     width: 350px;
     font-size: 20px;
     background-color:rgb(233, 165, 116);
+}
+
+#dishcategory{
+    margin-bottom: 30px;
 }
 
 #enter{
@@ -29,6 +34,7 @@ body{
     margin-left: 20px;
     background-color:rgb(235, 149, 88);
     border-radius: 10%;
+    cursor: pointer;
 }
 
 #barrow1{
@@ -43,6 +49,7 @@ body{
     font-size: 30px;
     background-color: darkgreen;
     color: black;
+    cursor:pointer;
 }
 
 #recipe{
@@ -53,12 +60,12 @@ body{
     background-color: white;
     margin-right: 10px;
     width: 500px;
-    height: 800px;
+    height: 880px;
 }
 
 #txt{
     background-color: white;
-    height: 800px;
+    height: 870px;
     width: 500px;
     margin: 0;
     white-space: pre-line;
@@ -72,6 +79,7 @@ body{
     background-color:black;
     transition-duration: 400ms;
     transition-timing-function:linear;
+    cursor:pointer;
 }
 
 #enter:hover{
@@ -81,3 +89,38 @@ body{
     transition-timing-function:linear;
 }
 
+#mode{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-image: url("moonwhite.png");
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    right: 60px;
+    top: 130px;
+}
+
+#mode:hover{
+    background-image: url(moonblack.png);
+    background-size: cover;
+    background-position: center;
+    transition-duration: 200ms;
+    transition-timing-function:linear;
+    cursor: pointer;
+}
+
+@keyframes enterFromRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+#txt{
+  animation: enterFromRight 0.8s ease-out forwards;
+}
